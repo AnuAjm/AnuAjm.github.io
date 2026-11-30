@@ -7,9 +7,11 @@ I welcome opportunities to collaborate with teams working on technical communica
 
 ## Professional Links
 
-- **LinkedIn:** [Connect on LinkedIn](https://www.linkedin.com/in/anushree-ajmire-22july/)
-- **GitHub:** [AnuAjm on GitHub](https://github.com/AnuAjm)
-- **Email:** [Send an email](mailto:anushree.ajmire@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anushree-ajmire-22july/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Explore%20Projects-181717?logo=github&logoColor=white)](https://github.com/AnuAjm)
+
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?logo=gmail&logoColor=white)](mailto:anushree.ajmire@gmail.com)
 
 
 For professional enquiries and collaboration opportunities, feel free to connect.
