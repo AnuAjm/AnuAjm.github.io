@@ -1,0 +1,31 @@
+
+site_name: Anushree | Technical Writing Portfolio
+site_description: Technical Writing, Industrial Documentation, API Documentation and Docs-as-Code
+site_author: Anushree
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: teal
+
+nav:
+  - Home: index.md
+  - About: about.md
+  - Experience: experience.md
+  - Skills: skills.md
+  - Documentation Samples:
+      - Industrial Documentation: samples/industrial.md
+      - API Documentation: samples/api.md
+      - User Guide: samples/user-guide.md
+  - Docs-as-Code Projects:
+      - Overview: projects/index.md
+      - Smart Device Docs: projects/smart-device.md
+  - Contact: contact.md
+
